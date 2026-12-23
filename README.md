@@ -1,20 +1,29 @@
-# Dhia | Developer portfolio
+# Mouhamed Hamani | Portfolio
 
-A single-page Next.js portfolio with sections for skills, projects and contact information. A scroll indicator tracks progress through the page.
+A single-page portfolio drawn in thread: scroll and the tangle combs out, 29 hand signs narrow to one, and a woven cloth zooms out into my skills.
+
+Live: https://portfolio-kappa-ashen-51.vercel.app
+
+Plain HTML, CSS and JavaScript with WebGL shaders. There is no build step and there are no dependencies to install.
 
 ## Run locally
 
-With Node.js and npm installed, run these commands from the repository root.
+With Node.js installed:
 
 ```sh
-npm install
-npm run dev
+node serve.mjs
 ```
 
-Open the local URL printed in the terminal.
+Then open http://localhost:4173.
 
-## Development
+## Where things are
 
-`app/page.tsx` assembles the sections. Edit `components/hero.tsx` to change the introduction or `components/projects.tsx` to update the featured work.
+- `index.html`: page text and structure
+- `main.js`: the project list, hero questions, controls and scroll animations
+- `textures.js`: the thread and weave shaders
+- `styles.css`: layout and styling
+- `vercel.json`: serves the folder as a static site
 
-Run `npm run build` to create a production build.
+## Credits
+
+Visual design adapted from the "Ravel" concept shared by [@tobiadonadon_](https://x.com/tobiadonadon_/status/2135435197394899397).

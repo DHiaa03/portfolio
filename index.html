@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouhamed Hamani, full-stack developer and creative technologist</title>
+<meta name="description" content="Explore interactive 3D worlds, web applications, motion design and Python APIs by Mouhamed Hamani, based in Bouira, Algeria.">
+<link rel="icon" href="assets/mh.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#signs">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round">
+      <path d="M7 4.6c4-1.6 8-1.3 11 .4"/><path d="M3.2 10.2C9 9.600 12 5.800 20.800 8.700"/>
+      <path d="M2.700 15.200C10 15 13 9.800 21.500 13"/><path d="M5.500 19.700C12 19.600 14 14.700 20.500 17.300"/>
+    </g>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><svg><use href="#mark"/></svg>Hamani</a>
+  <nav aria-label="Sections"><a href="#signs">Signs</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#skills">Skills</a><a href="#featured">Featured</a><a href="#toolkit">Toolkit</a></nav>
+  <button class="sound" id="sound" type="button" aria-pressed="false">
+    <svg viewBox="0 0 20 10" aria-hidden="true"><path id="soundWave" d="M1 5H19"/></svg>Sound
+  </button>
+  <a class="ask" href="#contact">Contact</a>
+  <i class="nav-progress" aria-hidden="true"><b id="navProgress"></b></i>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-copy" id="heroCopy">
+      <h1>Mouhamed<br>Hamani.</h1>
+      <p><b>Full-stack developer &amp; creative technologist</b>I build web applications, design interactive 3D worlds and automate business workflows.</p>
+    </div>
+    <div class="demo" id="demo">
+      <div class="demo-q">
+        <div class="tabs" role="group" aria-label="Example questions" id="demoTabs">
+          <button type="button">What I do</button><button type="button">Start here</button><button type="button">Hiring</button>
+        </div>
+        <p id="demoQuestion"></p>
+      </div>
+      <div class="demo-a">
+        <span class="demo-label" id="demoLabel">Thinking</span>
+        <ol id="demoSteps"></ol>
+      </div>
+      <i class="demo-bar" id="demoBar" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section class="thinking" id="signs">
+    <div class="stage" id="stage">
+      <canvas id="linesCanvas" aria-hidden="true"></canvas>
+      <div class="captions" id="captions">
+        <div><h2>It opens on<br>29 signs.</h2><p>My ASL recognition model reads a photo of a hand and sorts it into one of 29 signs. Here is that idea, drawn in thread.</p></div>
+        <div><h2>It lets go of<br>what can’t fit.</h2><p>This hand is a closed fist, so every sign with a raised finger falls away.</p></div>
+        <div><h2>It doubts what is left.</h2><p>The hard part. Real photos showed me how much lighting and backgrounds can mislead it.</p></div>
+        <div><h2>It keeps the<br>one that holds.</h2><p>Built with TensorFlow, FastAPI and Docker. <a href="https://github.com/DHiaa03/sign_language_cnn" target="_blank" rel="noreferrer">See the code</a></p></div>
+      </div>
+      <div id="chips"></div>
+      <div class="held" id="held">Letter A</div>
+      <div class="count"><b id="count">29</b><span id="countLabel">signs still possible</span></div>
+    </div>
+  </section>
+
+  <section class="effort" id="projects">
+    <div class="weave-panel">
+      <canvas id="effortCanvas" aria-hidden="true"></canvas>
+      <div class="effort-copy">
+        <h2>Fourteen projects,<br>one slider.</h2>
+        <p>Drag through everything I’ve built. The cloth changes with the kind of work.</p>
+      </div>
+    </div>
+    <div class="dial">
+      <div class="tabs" role="group" aria-label="Kind of project" id="effortTabs">
+        <button type="button">Web</button><button type="button">3D &amp; motion</button><button type="button">AI &amp; data</button><button type="button">Automation</button>
+      </div>
+      <div aria-live="polite">
+        <h3 class="dial-q" id="projectName"></h3>
+        <p class="dial-d" id="projectText"></p>
+      </div>
+      <div class="slider" id="slider">
+        <i class="ticks"></i><i class="fill"></i>
+        <input type="range" id="range" min="0" max="13" step="1" value="5" aria-label="Browse projects">
+        <i class="knob"><i></i></i>
+      </div>
+      <dl><div><dt>Project</dt><dd id="oIndex"></dd></div><div><dt>Built with</dt><dd id="oStack"></dd></div><div><dt>Open</dt><dd class="open" id="oLinks"></dd></div></dl>
+    </div>
+  </section>
+
+  <section class="proof" id="proof">
+    <div class="split"><h2>Pull any thread.</h2><p>Everything I say about my work is sewn to a project. Press a claim and see what it hangs on.</p></div>
+    <div class="sewn" id="sewn">
+      <div class="answer">
+        <p class="claims">I’ve built <span role="button" tabindex="0" data-c="0">a 3D world you can walk through</span>, <span role="button" tabindex="0" data-c="1">a shop with its own backend</span>, <span role="button" tabindex="0" data-c="2">a model tested on real photos</span> and <span role="button" tabindex="0" data-c="3">a workflow that starts at 8 every morning</span>.</p>
+        <p class="why" id="why" aria-live="polite"></p>
+      </div>
+      <div class="source">
+        <div class="source-head"><b>My projects</b><span>5 of 14 shown</span></div>
+        <ol>
+          <li><b>Over Knit</b><span>Scrolling moves through nine video clips across five scenes.</span></li>
+          <li data-s="0"><b>Kasumi</b><span>A floating citadel with 25 houses and 65 bridges.</span></li>
+          <li data-s="1"><b>Black Elegance</b><span>A fashion storefront with a separate frontend and backend.</span></li>
+          <li data-s="2"><b>ASL recognition</b><span>A CNN for 29 hand signs, checked against real photos.</span></li>
+          <li data-s="3"><b>Team dispatch</b><span>Reads the task sheet and sends each person their briefing.</span></li>
+        </ol>
+      </div>
+      <svg id="threads" aria-hidden="true"></svg>
+    </div>
+  </section>
+
+  <section class="uses" id="skills">
+    <div class="uses-stage" id="usesStage">
+      <div class="uses-grid" id="usesGrid">
+        <article class="use blue"><canvas data-art="contracts"></canvas><h3>Frontend</h3><p>React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite</p><a href="#projects" data-project="Over Knit">See it in Over Knit</a></article>
+        <div class="tile" id="tile"><canvas id="usesCanvas" aria-hidden="true"></canvas><h2 id="together">Together<br>they ship.</h2></div>
+        <article class="use green"><canvas data-art="maths"></canvas><h3>Backend &amp; APIs</h3><p>Python, FastAPI, PHP, REST APIs, Pydantic, MySQL, Redis</p><a href="#projects" data-project="Symptom classifier">See it in Symptom classifier</a></article>
+        <article class="use pink"><canvas data-art="code"></canvas><h3>3D &amp; motion</h3><p>Blender, Three.js, GSAP, 3D modeling, motion graphics, scroll animation</p><a href="#projects" data-project="Kasumi">See it in Kasumi</a></article>
+        <article class="use cream"><canvas data-art="plans"></canvas><h3>Machine learning</h3><p>TensorFlow, Keras, Scikit-learn, CNNs, decision trees, data cleaning</p><a href="#projects" data-project="ASL recognition">See it in ASL recognition</a></article>
+      </div>
+      <h2 class="guess" id="guess">One skill<br>is a thread.</h2>
+    </div>
+  </section>
+
+  <section class="notes" id="featured">
+    <div class="split"><h2>Pieces I’d<br>show first.</h2><p>Three you can open right now, and the model behind the 29 signs.</p></div>
+    <div class="note-grid">
+      <article class="note tall"><a class="pic has-img" href="https://kasumi-citadel.vercel.app/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/kasumi.webp" alt="" loading="lazy"><canvas data-note="plum"></canvas></a><div><span style="--c:#f26a3d">Blender, Three.js</span><h3>Kasumi, a citadel<br>you can fly over</h3><p class="links"><a href="https://kasumi-citadel.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/DHiaa03/kasumi-citadel" target="_blank" rel="noreferrer">Code</a></p></div></article>
+      <article class="note wide"><a class="pic has-img" href="https://overknit-scroll.vercel.app/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"><img src="assets/over.jpg" alt="" loading="lazy"><canvas data-note="weave"></canvas></a><div><span style="--c:#ffb52b">React, Vite, Tailwind CSS</span><h3>Over Knit, a lookbook<br>that moves</h3><p class="links"><a href="https://overknit-scroll.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/DHiaa03/interactive-scroll-site" target="_blank" rel="noreferrer">Code</a></p></div></article>
+      <article class="note"><a class="pic has-img" href="https://e-com-ten-zeta.vercel.app/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"><img class="right" src="assets/black.webp" alt="" loading="lazy"><canvas data-note="sea"></canvas></a><div><span style="--c:#4a7dff">React, Docker</span><h3>Black Elegance, a store</h3><p class="links"><a href="https://e-com-ten-zeta.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/DHiaa03/e_com" target="_blank" rel="noreferrer">Code</a></p></div></article>
+      <article class="note"><a class="pic" href="https://www.linkedin.com/feed/update/urn:li:activity:7498684610684563456/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"><canvas data-note="meadow"></canvas></a><div><span style="--c:#1d9e62">TensorFlow, FastAPI</span><h3>ASL recognition</h3><p class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7498684610684563456/" target="_blank" rel="noreferrer">View post</a><a href="https://github.com/DHiaa03/sign_language_cnn" target="_blank" rel="noreferrer">Code</a></p></div></article>
+    </div>
+  </section>
+
+  <section class="build" id="toolkit">
+    <h2>What I work with.</h2>
+    <div class="facts" id="facts">
+      <canvas data-string="#f26a3d"></canvas>
+      <div class="fact"><b>14 projects</b><p>Web, 3D, AI and automation. 11 of them have public code on GitHub.</p></div>
+      <canvas data-string="#ffb52b"></canvas>
+      <div class="fact"><b>n8n, Odoo</b><p>Automation with Telegram, Gmail and Google Sheets. Odoo is the one I’m learning now.</p></div>
+      <canvas data-string="#5b8def"></canvas>
+      <div class="fact"><b>Docker, Git</b><p>Developer tools, along with Docker Compose, GitHub and Linux.</p></div>
+      <canvas data-string="#a8d84e"></canvas>
+      <div class="fact"><b>English, French</b><p>For full-time work, freelance projects and internships, in Algeria or remotely worldwide.</p></div>
+      <canvas data-string="#f08bb8"></canvas>
+    </div>
+    <div class="code">
+      <div class="code-head">
+        <div class="tabs" role="group" aria-label="Language" id="codeTabs"><button type="button">Python</button><button type="button">TypeScript</button></div>
+        <button class="ask" type="button" id="copy">Copy</button>
+      </div>
+      <pre id="codeBody" tabindex="0"></pre>
+    </div>
+  </section>
+</main>
+
+<footer class="end" id="contact">
+  <canvas id="endCanvas" role="img" aria-label="Hamani"></canvas>
+  <div class="end-copy">
+    <div class="end-row"><h2>Let’s talk.</h2><div class="end-act"><button type="button" data-ask>Ask me a question</button><a class="lime" href="mailto:mouhamedhamani492@gmail.com">Email me</a></div></div>
+    <div class="end-row mail"><a href="mailto:mouhamedhamani492@gmail.com">mouhamedhamani492@gmail.com</a><button type="button" id="copyMail">Copy email</button></div>
+    <div class="end-row small">
+      <a class="brand" href="#top"><svg><use href="#mark"/></svg>Hamani</a>
+      <nav aria-label="Footer"><a href="#signs">Signs</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#skills">Skills</a><a href="#featured">Featured</a><a href="#toolkit">Toolkit</a><a href="https://github.com/DHiaa03" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/mouhamed-hamani-0018a639b/" target="_blank" rel="noreferrer">LinkedIn</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Vercel Analytics: only on the deployed site, not while working locally
+  if (!/^(localhost|127\.|$)/.test(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    const s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.append(s);
+  }
+</script>
+<script src="textures.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

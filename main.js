@@ -38,9 +38,9 @@
   /* ---------- hero ---------- */
   const DEMOS = [
     { q: 'What do you actually do?', a: 'Full-stack developer and creative technologist',
-      s: ['Reading 14 projects', 'Only websites? No, there are 3D worlds too', 'Only 3D? No, there is AI and automation', 'Putting it all together'] },
+      s: ['Reading 15 projects', 'Only websites? No, there are 3D worlds too', 'Only 3D? No, there is AI and automation', 'Putting it all together'] },
     { q: 'Which project should I open first?', a: 'Kasumi, a floating citadel in 3D',
-      s: ['Sorting 14 projects', 'Three of them have a live demo', 'One has 25 houses and 65 bridges', 'And you can walk its streets at night'] },
+      s: ['Sorting 15 projects', 'Four of them have a live demo', 'One has 25 houses and 65 bridges', 'And you can walk its streets at night'] },
     { q: 'Are you available for work?', a: 'Yes. Email me and let’s talk',
       s: ['Full-time, freelance and internships', 'In Algeria, from Bouira', 'Or remotely, anywhere in the world', 'In English or French'] },
   ];
@@ -170,7 +170,7 @@
     $('#held').style.cssText = `opacity:${badge};transform:translate(${(1 - badge) * -50}px,-50%) scale(${mix(.9, 1, badge)})`;
   }
 
-  /* ---------- projects: one slider, fourteen stops ---------- */
+  /* ---------- projects: one slider, fifteen stops ---------- */
   // kind: 0 web, 1 3D & motion, 2 AI & data, 3 automation (same order as the tabs)
   const PROJECTS = [
     { name: "Black Elegance", kind: 0, stack: "React, React Router, Docker", text: "A fashion e-commerce storefront with a separate frontend and backend.", live: "https://e-com-ten-zeta.vercel.app/", repo: "e_com" },
@@ -179,6 +179,7 @@
     { name: "Dahba9 AI", kind: 0, stack: "JavaScript, PHP", text: "A minimal browser interface for sending questions to an AI service through a PHP backend.", repo: "dahba9_ai" },
     { name: "Personal portfolio", kind: 0, stack: "Next.js, Three.js, GSAP", text: "My portfolio website and experiments with interactive design.", repo: "portfolio" },
     { name: "Kasumi", kind: 1, stack: "Blender, Three.js", text: "Explore a floating citadel with 25 houses and 65 bridges. Fly above its rooftops or walk the streets at night.", live: "https://kasumi-citadel.vercel.app/", repo: "kasumi-citadel" },
+    { name: "MRI simulator", kind: 1, stack: "TypeScript, React, Three.js, Blender", text: "A virtual MRI scanner in the browser. It simulates the signal, reconstructs the image and teaches the physics in ten lessons.", live: "https://mri-simulator-azure.vercel.app/", repo: "mri-simulator" },
     { name: "Over Knit", kind: 1, stack: "React, Vite, Tailwind CSS", text: "A fashion lookbook where scrolling moves through nine video clips across five scenes.", live: "https://overknit-scroll.vercel.app/", repo: "interactive-scroll-site" },
     { name: "LGPSM", kind: 1, stack: "React, TypeScript", text: "A fashion landing page with an interactive spotlight that reveals a second image under the cursor.", post: "https://www.linkedin.com/feed/update/urn:li:activity:7497594950885203968/", repo: "hero-" },
     { name: "ASL recognition", kind: 2, stack: "TensorFlow, FastAPI, Docker", text: "A CNN classifies 29 hand signs. Tests with real photos exposed sensitivity to lighting and backgrounds.", post: "https://www.linkedin.com/feed/update/urn:li:activity:7498684610684563456/", repo: "sign_language_cnn" },
